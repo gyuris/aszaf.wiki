@@ -20,7 +20,7 @@ npm install xmldom
 npm install --save node-7z
 npm install json2csv --save
 ```
-Futtatás:
+Futtatás a gyökérből:
 ```
-nodejs build.js
+nodejs util/build.js
 ```
