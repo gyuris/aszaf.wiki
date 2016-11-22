@@ -15,10 +15,11 @@ sudo apt-get install npm p7zip-full
 ```
 * Telepítsük a szükséges Node.js csomagokat
 ```
+mkdir node_modules
 npm install xpath
 npm install xmldom
-npm install --save node-7z
-npm install json2csv --save
+npm install node-7z
+npm install json2csv
 ```
 Futtatás a gyökérből:
 ```
